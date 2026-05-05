@@ -1,0 +1,4 @@
+name,n_nodes,n_edges,density,avg_clustering,avg_path_length,diameter,avg_degree,max_degree,min_degree,n_hubs,power_law_gamma,is_small_world,c_random_ref,l_random_ref
+ER,496,1230,0.01002,0.009,4.0553,9,4.96,14,1,38,1.194,False,0.009999,3.8759
+WS,500,1500,0.012024,0.4645,5.6972,11,6.0,9,4,87,2.68,True,0.012,3.4684
+BA,500,1491,0.011952,0.0559,3.1906,5,5.964,66,3,26,1.765,False,0.011928,3.4801

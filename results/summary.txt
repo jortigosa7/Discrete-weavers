@@ -1,0 +1,39 @@
+============================================================
+  RESUMEN FINAL - discrete_weavers
+============================================================
+
+  N=500  beta=0.3  gamma=0.05  R0_teorico=6.0
+
+  PREGUNTA 1: ¿Qué red propaga más rápido? (menor t_pico)
+    ER: t_pico = 8.8 pasos
+    WS: t_pico = 11.8 pasos
+    BA: t_pico = 6.7 pasos
+  -> Respuesta: Red BA (t_pico=6.7)
+
+  PREGUNTA 2: ¿Qué red infecta más? (mayor final_size)
+    ER: final_size = 0.994
+    WS: final_size = 1.000
+    BA: final_size = 1.000
+  -> Respuesta: Red WS (1.000)
+
+  PREGUNTA 3: ¿Cuánto cambia la cascada semilla hub vs aleatoria?
+    ER: random=0.994 -> hub=0.993  (-0.0%)
+    WS: random=1.000 -> hub=1.000  (+0.0%)
+    BA: random=1.000 -> hub=0.999  (-0.0%)
+
+  PREGUNTA 4: La red BA tiene umbral epidemico casi nulo?
+    gamma_BA = 1.765  (gamma < 3 => <k^2> diverge => lambda_c -> 0)
+    Condicion cumplida: True
+    (Pastor-Satorras & Vespignani, 2001: redes SF con gamma<=3 carecen
+     de umbral epidemico finito en el limite N->inf)
+
+  ARCHIVOS GENERADOS en results/:
+    sir_curves_ER/WS/BA.png       — curvas S(t)I(t)R(t)
+    network_ER/WS/BA_t*.png       — snapshots de la red
+    heatmap_ER/WS/BA.png          — mapas de tiempo de infección
+    degree_distribution.png       — P(k) log-log
+    comparison_bars.png           — clustering y distancia por modelo
+    cascade_comparison.png        — cascada random vs hub
+    metrics_comparison.csv        — métricas estructurales
+    monte_carlo_{red}_{modo}.csv  — series SIR agregadas
+============================================================
